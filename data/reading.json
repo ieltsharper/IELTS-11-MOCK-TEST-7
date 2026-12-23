@@ -1,0 +1,436 @@
+{
+ "passages": [
+  {
+   "n": 1,
+   "title": "Ahead of its Time",
+   "sub": "<em>A chance discovery in New Zealand has challenged the country's recorded history</em>",
+   "paras": [
+    {
+     "l": "",
+     "t": "One October afternoon, a young New Zealander, Sam Tobin, called his dogs and went for a walk down to the nearby Ruamahanga River. Having been very high for days, the river had at last fallen, and Tobin was eager to see what changes the floods had brought. The family farm borders the river and a four-metre-high flood bank testifies to its natural tendency to flood."
+    },
+    {
+     "l": "",
+     "t": "Tobin stepped out onto a broad shoulder of river sand, where he noticed what he initially took to be a whitish rock, lit by the sun. Then, getting closer, he realised it was a bone. Such a thing was not uncommon in these parts-he had often come across bone fragments, or even whole skeletons, of cows and sheep. But as he scraped aside the stones he realised it was a human bone, something quite new in his experience. As he picked it up, he saw it was a skull, discoloured with age."
+    },
+    {
+     "l": "",
+     "t": "Tobin replaced the skull and hurried home to tell his mother what the river had delivered to their doorstep. It would prove to be a spectacular find, setting in motion an investigation by some of the country's most respected specialists, and ultimately challenging our most firmly held assertions about the human settlement of New Zealand."
+    },
+    {
+     "l": "",
+     "t": "The police were immediately called, but despite a thorough search could find nothing that might shed light on the identity of the Ruamahanga skull, or the circumstances of its sudden appearance. The skull was then taken north to be examined by forensic pathologist Dr Ferris, at Auckland Hospital. Despite being hampered by its damaged and incomplete condition-the jawbone and lower left portion of the cranium were missing-Dr Ferris determined that the skull was that of a female. He then consulted with a colleague, Dr Koelmeyer, who believed that the deterioration of the bone placed the time of death before living memory' and, most significantly as it would turn out, the skull appeared to be European in origin."
+    },
+    {
+     "l": "",
+     "t": "Wellington-based forensic anthropologist Dr Watt also examined the skull, and suggested it belonged to a 40-45 year-old. He believed that it could be the remains of an old farm burial, but was not certain, and proposed the use of radiocarbon dating to make sure it wasn't a recent death. As a result, the Institute of Geological and Nuclear Sciences (GNS) in Lower Hutt was contacted, and provided with a sample of bone that had originated in the top of the skull. In a little over three weeks the seemingly astonishing results from the GNS laboratory came back. Cutting through the bewildering complexity of the scientific analysis was a single line reading: conventional radiocarbon age approximately 296 years. This was staggering, for the skull was about 200 years older than Dr Koelmeyer had believed."
+    },
+    {
+     "l": "",
+     "t": "Of course, a skull of this age wasn't particularly unusual in New Zealand. The Maori people have been living in the country for at least 800 years and scientists frequently come across human remains of considerable age. The fascinating question, however, was how a skull of this race, let alone this gender, had reached these remote islands in the South Pacific at such a time, long before the arrival of the explorer Captain Cook in 1769, and perhaps even before the very first European landfall-the fleeting visit of the Dutch explorer Tasman in 1642-neither of whom had women among their crews. The first known European women in the Pacific came with a doomed colonising venture which sailed from Peru in 1595 under the command of Spanish captain Mendana. However, it is unlikely the Ruamahanga skull originated from this expedition because no evidence of Mendana's ships has ever been found in New Zealand, while a team of archaeologists working in the Solomon Islands in 1970 did discover the remains of European vessels dating from the 16th century."
+    },
+    {
+     "l": "",
+     "t": "Two centuries were to pass before the first recorded European females arrived in New Zealand, both having escaped from prison in Australia. Kathleen Hagerty and Charlotte Edgar are known to have reached the country in 1806. How do we account for the Ruamahanga skull, which appears to be about 100 years older than that? It is impossible to say with certainty, but the most likely explanation is that a Spanish or Portuguese trading ship was washed onto these wild shores as a result of a shipwreck and a woman got ashore. Implausible, perhaps, but the Ruamahanga skull, today resting in the Wellington Museum, could be the kind of concrete evidence that demands such a re-evaluation of history."
+    }
+   ],
+   "foot": [],
+   "groups": [
+    {
+     "type": "tfng",
+     "from": 1,
+     "to": 4,
+     "head": "Questions 1–4",
+     "instr": [
+      "Do the following statements agree with the information given in the passage?",
+      "TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this."
+     ],
+     "legend": [],
+     "labels": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "items": [
+      {
+       "n": 1,
+       "t": "The Ruamahanga River often floods."
+      },
+      {
+       "n": 2,
+       "t": "When Tobin first found the object in the river, he mistook it for something else."
+      },
+      {
+       "n": 3,
+       "t": "Tobin could not decide what part of the body the bone came from."
+      },
+      {
+       "n": 4,
+       "t": "Tobin's mother was surprised that the skull caused debate among specialists."
+      }
+     ]
+    },
+    {
+     "type": "html",
+     "from": 5,
+     "to": 9,
+     "head": "Questions 5–9",
+     "instr": [
+      "Complete the flowchart below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer."
+     ],
+     "html": "<p class=\"n-h\"><strong>The events after the river flooded</strong></p><p>Stage 1: Tobin found a human skull.</p><p>Stage 2: The [[5]] were initially involved in trying to explain the presence of the skull.</p><p>Stage 3: Dr Ferris believed the skull belonged to a female.</p><p>Stage 4: Dr Koelmeyer suggested it was a [[6]] skull.</p><p>Stage 5: Dr Watt recommended [[7]] to establish the skull's age.</p><p>Stage 6: A bone [[8]] was sent to the GNS.</p><p>Stage 7: The age of the skull was about [[9]] years.</p>"
+    },
+    {
+     "type": "html",
+     "from": 10,
+     "to": 13,
+     "head": "Questions 10–13",
+     "instr": [
+      "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer."
+     ],
+     "html": "<p class=\"n-h\"><strong>The problem of the skull's origins</strong></p><p>Old bones are common in New Zealand: the Maori have been living there for 800 years.</p><p>The Ruamahanga skull is surprising because of its: age, [[10]] and gender.</p><p>Mendana expedition: a possible source of the skull, but it probably did not visit New Zealand. Evidence of this expedition was found elsewhere by [[11]].</p><p>New Zealand: the first European explorer arrived in 1642. Hagerty and Edgar arrived in 1806 from [[12]], where they had been imprisoned.</p><p>Possible solution: the Ruamahanga skull may have reached New Zealand in the 17th century after a [[13]].</p>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The History of Steel",
+   "sub": "",
+   "paras": [
+    {
+     "l": "",
+     "t": "Due to its high tensile strength and relatively low cost, steel is one of the most commonly used materials in modern construction. As an alloy of iron and carbon – among other materials – steel is produced through a process known as smelting. This involves heating iron ore in blast furnaces to remove its impurities before adding carbon. Smelting is a technique that has been used by humans since around the 13th century BCE, when early blacksmiths discovered that iron ore was stronger when heated by charcoal. However, the first large-scale steel production occurred in southern India and Sri Lanka in the 6th century BCE. The steel produced there was known as wootz steel and was renowned for its strength. It was exported throughout the world, but became particularly prevalent in the Middle East, where it was used to make weapons."
+    },
+    {
+     "l": "",
+     "t": "While wootz steel was produced in a crucible, a metal container in which pure iron and carbon were heated and then cooled, other methods of production were used in both China and Europe. These included the tempering of steel, a method to reduce steel’s brittleness which was discovered by the Romans for use in strengthening weapons. In China meanwhile, steel was common throughout the country from the 3rd century BCE onwards. Some of this steel was probably produced through combining wrought iron and high-quality cast iron, as was the case with the sword of Liu Bang, the first Han emperor. Sophisticated methods of steel production were in use in China from at least the 11th century AD, including an early version of the Bessemer process which would revolutionise European steel manufacturing around eight centuries later."
+    },
+    {
+     "l": "",
+     "t": "The start of the Industrial Revolution in Europe in the 18th century saw a massive increase in the use of steel. This steel boom was facilitated by several innovations. The first was Benjamin Huntsman’s invention of a technique for producing high-quality steel in a crucible in 1740. Huntsman was a clockmaker who wanted to make a better quality of steel for his clock springs. He came up with the idea of heating the steel in a crucible until it melted, a method that gave the resulting steel a more uniform composition. The invention of the steam engine during this period also boosted demand for steel, while Henry Cort’s invention of the steel rolling system in 1783 – a new way of producing steel rapidly – led to a much higher output."
+    },
+    {
+     "l": "",
+     "t": "The next significant milestone in the history of steel was the invention of the Bessemer process, a means of steel production in which impurities were removed through the introduction of air to molten iron. This resulted in much stronger steel that could also be produced relatively cheaply. It was developed by Henry Bessemer in 1856, although it had been used in various forms for centuries, and subsequently allowed for the inexpensive mass production of steel. Following the adoption of this process, steel became the most important material in industrialisation. It could now be produced at prices low enough to make it a cost-effective material for large-scale buildings, bridges and railroads, where it would soon replace less durable wrought iron rails."
+    },
+    {
+     "l": "",
+     "t": "The use of steel in large constructions was most evident in two huge projects in America: the Brooklyn Bridge – the first steel suspension bridge – and the Home Insurance Building in Chicago – the first steel skyscraper. Both were completed in the 1880s and symbolised America’s new position as global leader in steel production. This was driven, in part, by Scottish-American industrialist Andrew Carnegie, who built a massive steel empire which stretched across the United States. Much of the steel produced by Carnegie’s steelworks was used in building the railroads which were being laid throughout the continent in the latter decades of the 19th century."
+    },
+    {
+     "l": "",
+     "t": "In the early 20th century steel’s role as the material of modern industry was further established by the invention of rust-resistant stainless steel in 1912. This resistant material increased the range of applications in which steel could be used. It led to the use of steel in housewares, surgical instruments and storage tanks, which were now able to transport liquids. In the next few decades of the 20th century, the two world wars both resulted in a spike in the production of steel, which was used for weapons and vehicles. Despite this high demand, steel was still relatively abundant and even replaced copper, which was much rarer, as the material of the American one cent coin for the duration of the Second World War. In recent decades, the steel industry has continued to grow, although China has replaced America as the main producer and consumer of steel. Indeed, it is estimated that China is now responsible for over 50 per cent of the world’s steel production."
+    }
+   ],
+   "foot": [],
+   "groups": [
+    {
+     "type": "box",
+     "from": 14,
+     "to": 18,
+     "head": "Questions 14–18",
+     "instr": [
+      "Look at the following statements (Questions 14–18) and the list of people below.",
+      "Match each statement with the correct person, <strong>A–E</strong>.",
+      "Write the correct letter, <strong>A–E</strong>, in boxes 14–18 on your answer sheet."
+     ],
+     "boxTitle": "List of People",
+     "options": {
+      "A": "Benjamin Huntsman",
+      "B": "Andrew Carnegie",
+      "C": "Henry Bessemer",
+      "D": "Liu Bang",
+      "E": "Henry Cort"
+     },
+     "items": [
+      {
+       "n": 14,
+       "t": "He created a way to cheaply produce large quantities of steel."
+      },
+      {
+       "n": 15,
+       "t": "He wanted to make better steel for clocks."
+      },
+      {
+       "n": 16,
+       "t": "He had a weapon made of two types of iron."
+      },
+      {
+       "n": 17,
+       "t": "He invented a steel rolling production system."
+      },
+      {
+       "n": 18,
+       "t": "He constructed a huge steel business in America."
+      }
+     ],
+     "after": true
+    },
+    {
+     "type": "html",
+     "from": 19,
+     "to": 22,
+     "head": "Questions 19–22",
+     "instr": [
+      "Complete the summary below.",
+      "Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.",
+      "Write your answers in boxes 19–22 on your answer sheet."
+     ],
+     "html": "<p class=\"n-title\"><strong>The Steel Industry in the 20th Century</strong></p><p>The steel industry grew significantly in the early decades of the 20th century due to the creation of [[19]]. Steel could now be used in a much wider range of applications, including for surgery, storage, and as [[20]]. The steel industry expanded further due to the two world wars which required a massive amount of steel for weapons. Although steel was in [[21]] during these conflicts, there was still enough steel for it to replace [[22]] as the material of one of the American coins.</p>"
+    },
+    {
+     "type": "tfng",
+     "from": 23,
+     "to": 26,
+     "head": "Questions 23–26",
+     "instr": [
+      "Do the following statements agree with the information given in Reading Passage 2?",
+      "In boxes 23–26 on your answer sheet, write"
+     ],
+     "legend": [
+      [
+       "TRUE",
+       "if the statement agrees with the information"
+      ],
+      [
+       "FALSE",
+       "if the statement contradicts the information"
+      ],
+      [
+       "NOT GIVEN",
+       "if there is no information on this"
+      ]
+     ],
+     "labels": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "items": [
+      {
+       "n": 23,
+       "t": "Wootz steel was only exported to the Middle East."
+      },
+      {
+       "n": 24,
+       "t": "A form of the Bessemer process was used in China before its use in Europe."
+      },
+      {
+       "n": 25,
+       "t": "Wrought iron rails lasted longer than steel ones."
+      },
+      {
+       "n": 26,
+       "t": "The Brooklyn Bridge remains the largest steel suspension bridge in the world."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Children’s literature studies today",
+   "sub": "",
+   "paras": [
+    {
+     "l": "",
+     "t": "Who studies children’s literature and what is it that they study? The answers to this question are complex and messy, because of the many confounding factors which exist in this field."
+    },
+    {
+     "l": "",
+     "t": "Firstly, unlike literature for adults, children’s literature is not generally written by its own readers. Adults write for children, and thus adult perceptions of what children are and of what they could and should be become woven into the literature."
+    },
+    {
+     "l": "",
+     "t": "Furthermore, some of those who study children’s literature (and those who write certain kinds of children’s books) are less interested in literary values than in the kinds of lessons it can teach—either in terms of creating better children or in terms of serving a particular curriculum. The issue of how a teacher can use a children’s book is often contentious, but even outside the classroom, much material for children is still didactic."
+    },
+    {
+     "l": "",
+     "t": "Thirdly, while almost all literature is currently promoted within a strong commercial matrix, children’s literature is often especially targeted for marketing initiatives. This fact means that readers are often recruited with a message that is negligibly literary and significantly oriented to ideas of consumption. Daniel Hade (2002) has raised useful questions about whether children’s experience of reading is altered when their books are part of a larger marketing framework involving the movie, the game, and the toy of a popular children’s book. How children perceive and respond to their stories in this new context is an important question."
+    },
+    {
+     "l": "",
+     "t": "It is also important to note that texts in an ever-increasing range of new media compete with print media for the attention of the child reader, and create definitional issues for scholars. Does the term literature exclusively imply a verbal text? If not, where are the limits? Could a literary computer game ever be considered a work of literature? If not, what kind of attention should be paid to it, since children themselves undoubtedly perceive their print literature as part of a broader continuum? The internet provides one forum through which children now communicate with each other. (In 2003, the internet search engine Google listed 7,920,000 sites relating to the Harry Potter novels; even allowing for duplication and dead ends, that is a number with revolutionary implications.)"
+    },
+    {
+     "l": "",
+     "t": "Finally, in the context of the higher education institutions where the formal study of children’s literature is often located, at least three disciplinary frameworks (English, education, and librarianship) fragment the focus of scholarly study of children’s literature."
+    },
+    {
+     "l": "",
+     "t": "How is the value of the imaginative encounter with the work of literature sustained and honored among such a welter of conflicting interests? One route through this maze is to ask the child readers for help. As David Lewis (2001) has perceptively noted, what children think of reading is not usually the same as what adults think, whether teachers or parents. As Lewis points out children sometimes see more and they often see differently. If those who study reading can explore children’s perceptions as well as those of adults, their understanding of the nature of reading will be enhanced."
+    },
+    {
+     "l": "",
+     "t": "Lewis makes a further valid point when he adds that exploring children’s perceptions is usually justified for educational reasons: “It is true that a better understanding of how children read and how they learn to read, is a prerequisite to improved approaches to teaching.” However, it can also be argued, as Lewis rightly does, that when children’s responses to literature are accessed and interpreted, they frequently lead to an understanding of how picture books appeal to children."
+    },
+    {
+     "l": "",
+     "t": "Young people’s accounts of what and how they read also enable a more sophisticated description of many of the complex processes involved in reading. All descriptions of reading run the risk of solipsism: i.e., this is how I read so this is what reading is for everyone. Asking other readers how they read, however, reduces that risk. For example, if I am a strong visualizer as I read, I may consider that visualization is a key component of successful reading and I may judge books by their capacity to evoke a vivid visual response. Other readers, however, may help me to realize that not everyone reads with mental pictures. Some readers respond to the patterns of the words, ‘hearing’ them inaudibly like a subliminal radio program. Others respond to the patterns of feelings in the story, responding with an emotional connection. Talking to competent readers, of all ages, provides a better understanding of reading experiences."
+    },
+    {
+     "l": "",
+     "t": "Children’s insights are even more important when it comes to understanding the significance of print literature as one aspect of literary culture. Too often adults assume that reading any book at all is a more worthwhile experience than playing a digital game of any kind. A humbler approach would include asking why the game appeals to the player. Many adults will probably never develop the automatic skills to process a game as readily as they can read a book. This does not indicate that a book is better, but that a particular set of skills is absent. Non-players must acknowledge that some fictional universes are thus closed to them, and a logical response would be to find someone who can guide them to the pleasures and challenges of the gaming world. Games need to be judged individually just as books do, and any evaluative framework needs to take this into account."
+    }
+   ],
+   "foot": [],
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 27,
+     "to": 29,
+     "head": "Questions 27–29",
+     "instr": [
+      "Choose the correct letter, <strong>A, B, C</strong> or <strong>D</strong>."
+     ],
+     "items": [
+      {
+       "n": 27,
+       "q": "Which of the following best summarises the writer’s argument in the second paragraph?",
+       "options": {
+        "A": "Children are portrayed as adults see them.",
+        "B": "Children are unable to write their own stories.",
+        "C": "Adults fail to stimulate children’s imaginations.",
+        "D": "Adult literature is too difficult for children."
+       }
+      },
+      {
+       "n": 28,
+       "q": "In the third paragraph, what does the writer say is the main interest of some people who study children’s literature?",
+       "options": {
+        "A": "the quality of the writing",
+        "B": "the imaginative content of stories",
+        "C": "the instructive nature of children’s books",
+        "D": "the way children are written about in stories"
+       }
+      },
+      {
+       "n": 29,
+       "q": "The main point of the writer’s argument in the fifth paragraph is to",
+       "options": {
+        "A": "demonstrate that academics consider computer games to be a logical extension of children’s literature.",
+        "B": "explore the impact of computers on the boundaries of children’s literature.",
+        "C": "illustrate that literature and computer games have different origins.",
+        "D": "prove that children are using computers more than they are reading literature."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "from": 30,
+     "to": 34,
+     "head": "Questions 30–34",
+     "instr": [
+      "Do the following statements agree with the views of the writer?"
+     ],
+     "legend": [
+      [
+       "YES",
+       "if the statement agrees with the views of the writer"
+      ],
+      [
+       "NO",
+       "if the statement contradicts the views of the writer"
+      ],
+      [
+       "NOT GIVEN",
+       "if it is impossible to say what the writer thinks about this"
+      ]
+     ],
+     "labels": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "items": [
+      {
+       "n": 30,
+       "t": "Children tend to make a clear distinction between print literature and electronic media."
+      },
+      {
+       "n": 31,
+       "t": "The study of children’s literature at higher education institutions is restricted to one subject area."
+      },
+      {
+       "n": 32,
+       "t": "Exploring children’s perceptions of reading will assist parents to choose suitable books for children."
+      },
+      {
+       "n": 33,
+       "t": "Adults may appreciate the appeal of illustrated stories better, if they have more information on how children read."
+      },
+      {
+       "n": 34,
+       "t": "Children should be asked what features they would like digital games to include."
+      }
+     ]
+    },
+    {
+     "type": "box",
+     "from": 35,
+     "to": 39,
+     "head": "Questions 35–39",
+     "instr": [
+      "Complete each sentence with the correct ending, <strong>A-H</strong>, below."
+     ],
+     "boxTitle": "List of endings",
+     "options": {
+      "A": "accepting that literature exists in a variety of forms today",
+      "B": "verbalising the words in their heads",
+      "C": "discovering the reading techniques used by others",
+      "D": "the style of written stories changing over time",
+      "E": "the lack of some specific abilities",
+      "F": "a deeper knowledge of the intricacies of reading",
+      "G": "children teaching adults to play computer games",
+      "H": "creating a variety of images in their minds"
+     },
+     "items": [
+      {
+       "n": 35,
+       "t": "Young people’s accounts of how they read lead to"
+      },
+      {
+       "n": 36,
+       "t": "The risk of solipsism is reduced by"
+      },
+      {
+       "n": 37,
+       "t": "Strong visualisers judge books on the basis that they are"
+      },
+      {
+       "n": 38,
+       "t": "Children’s insights are important in"
+      },
+      {
+       "n": 39,
+       "t": "When adults read a book more easily than they play a digital game it simply suggests"
+      }
+     ],
+     "after": false
+    },
+    {
+     "type": "mcq",
+     "from": 40,
+     "to": 40,
+     "head": "Question 40",
+     "instr": [
+      "Choose the correct letter, <strong>A, B, C</strong> or <strong>D</strong>."
+     ],
+     "items": [
+      {
+       "n": 40,
+       "q": "What was the writer’s main purpose in writing this article?",
+       "options": {
+        "A": "to evaluate how the process of reading fits into children’s literature studies",
+        "B": "to discuss the impact of the increasing commercial influence on children’s literature studies",
+        "C": "to review the challenges in the field of children’s literature studies and suggest how to proceed",
+        "D": "to provide arguments in favor of including computerized forms of media in children’s literature studies"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

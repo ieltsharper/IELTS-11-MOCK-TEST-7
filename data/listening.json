@@ -1,0 +1,251 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 1,
+     "to": 10,
+     "head": "Questions 1–10",
+     "instr": [
+      "Complete the notes below. Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Job Enquiry</strong></p><p>Example</p><ul><li>name: Freddie Lea</li><li>location: [[1]] Island</li><li>Starting date: [[2]]</li><li>Age: 17</li><li>Four vacancies for [[3]]</li><li>Pay: 5.52 per hour</li><li>Qualities required: the ability to [[4]]</li></ul><ul><li>Duties:</li></ul><p>+ Offer table service</p><p>+ Look after [[5]]</p><ul><li>Extra advantage: the ability of the candidate to [[6]]</li><li>Benefits:</li></ul><p>+ free [[7]]</p><p>+ a [[8]] will be provided</p><ul><li>Interview arranged for [[9]] at 10:00 am</li><li>Need to take</li></ul><p>+ a reference letter from employer</p><p>+ a bank statement</p><p>+ the application form with a [[10]]</p>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 11,
+     "to": 15,
+     "head": "Questions 11–15",
+     "instr": [
+      "Choose the correct answer, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+     ],
+     "items": [
+      {
+       "n": 11,
+       "q": "What point is made about the history of the company?",
+       "options": {
+        "A": "It was quickly established.",
+        "B": "It took a long time to establish.",
+        "C": "It was set up by a relative."
+       }
+      },
+      {
+       "n": 12,
+       "q": "Why should the company recruit more temporary staff?",
+       "options": {
+        "A": "It plans to develop new products.",
+        "B": "The old staff are having an illness.",
+        "C": "It aims to meet the new demands of customers."
+       }
+      },
+      {
+       "n": 13,
+       "q": "How long will the employees work in the company?",
+       "options": {
+        "A": "a few weeks",
+        "B": "half a year",
+        "C": "indefinitely"
+       }
+      },
+      {
+       "n": 14,
+       "q": "The largest number of positions are in the department of",
+       "options": {
+        "A": "administration.",
+        "B": "production.",
+        "C": "package delivery."
+       }
+      },
+      {
+       "n": 15,
+       "q": "What’s the current problem with the company?",
+       "options": {
+        "A": "outdated machines",
+        "B": "inadequate skills",
+        "C": "late payment"
+       }
+      }
+     ],
+     "title": "An Electronic Toy Company"
+    },
+    {
+     "type": "box",
+     "from": 16,
+     "to": 20,
+     "head": "Questions 16–20",
+     "instr": [
+      "What’s the responsibility of each temporary staff member?",
+      "Choose <strong>FIVE</strong> answers from the box and write the correct letter, <strong>A-F</strong>, next to Questions 16-20"
+     ],
+     "boxTitle": "Responsibilities",
+     "options": {
+      "A": "computer",
+      "B": "wage",
+      "C": "production",
+      "D": "maintenance",
+      "E": "research and development",
+      "F": "maintaining customer relationship"
+     },
+     "after": false,
+     "items": [
+      {
+       "n": 16,
+       "t": "1st person"
+      },
+      {
+       "n": 17,
+       "t": "2nd person"
+      },
+      {
+       "n": 18,
+       "t": "3rd person"
+      },
+      {
+       "n": 19,
+       "t": "4th person"
+      },
+      {
+       "n": 20,
+       "t": "5th person"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 21,
+     "to": 26,
+     "head": "Questions 21–26",
+     "instr": [
+      "Choose the correct answer."
+     ],
+     "items": [
+      {
+       "n": 21,
+       "q": "Adele read the article about Bitublocks because",
+       "options": {
+        "A": "it’ll help her write an assignment.",
+        "B": "she has to present it at a seminar.",
+        "C": "it’s on her dissertation topic."
+       }
+      },
+      {
+       "n": 22,
+       "q": "What does Adele think is the most innovative aspect of the manufacture of Bitublocks?",
+       "options": {
+        "A": "It uses entirely recycled materials.",
+        "B": "It does not involve a chemical reaction.",
+        "C": "It is such a simple process."
+       }
+      },
+      {
+       "n": 23,
+       "q": "Ray was surprised to read that the Bitublocks are so",
+       "options": {
+        "A": "stable.",
+        "B": "light.",
+        "C": "absorbent."
+       }
+      },
+      {
+       "n": 24,
+       "q": "What do both Adele and Ray say about the manufacture of Bitublocks?",
+       "options": {
+        "A": "Existing methods are used.",
+        "B": "Cheap materials are used",
+        "C": "Only local materials are used."
+       }
+      },
+      {
+       "n": 25,
+       "q": "What insight did Ray get from reading about the hospital building?",
+       "options": {
+        "A": "how quickly UK building projects are growing",
+        "B": "how poor UK construction materials are",
+        "C": "how much material the UK construction industry uses"
+       }
+      },
+      {
+       "n": 26,
+       "q": "Adele thinks the research into the hospital was included in the article to show",
+       "options": {
+        "A": "how much recycled material is currently used.",
+        "B": "ways to improve the levels of recycling.",
+        "C": "problems caused when using recycled materials"
+       }
+      }
+     ],
+     "title": "Bricks made from waste"
+    },
+    {
+     "type": "multi",
+     "from": 27,
+     "to": 28,
+     "head": "Questions 27 and 28",
+     "instr": [
+      "Choose <strong>TWO</strong> correct answers."
+     ],
+     "prompt": "Which TWO things make Veggieblocks different from Bitublocks?",
+     "options": {
+      "A": "They are cheaper to produce.",
+      "B": "They have a more acceptable colour.",
+      "C": "They are simpler to manufacture.",
+      "D": "They have problems with their smell",
+      "E": "They can be more easily covered."
+     }
+    },
+    {
+     "type": "multi",
+     "from": 29,
+     "to": 30,
+     "head": "Questions 29 and 30",
+     "instr": [
+      "Choose <strong>TWO</strong> correct answers."
+     ],
+     "prompt": "Which TWO things about the future of the construction industry do Adele and Ray agree on?",
+     "options": {
+      "A": "Architects will be willing to use new materials.",
+      "B": "Bitublocks will have a major impact.",
+      "C": "The industry will change very fast.",
+      "D": "Veggieblocks will become very popular.",
+      "E": "Financial incentives will be an important influence"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 31,
+     "to": 40,
+     "head": "Questions 31–40",
+     "instr": [
+      "Write <strong>ONE WORD ONLY</strong> in each gap"
+     ],
+     "html": "<p class=\"n-title\"><strong>Kite-making by the Maori people of New Zealand</strong></p><p class=\"n-h\"><strong>Making and appearance of the kites:</strong></p><ul><li>the priests who made the kites had rules for size and scale</li><li>[[31]] was not allowed during a kite’s preparation</li></ul><p>Kites:</p><ul><li>often represented a bird, a god, or a/an [[32]]</li><li>had frames that were decorated with grasses and [[33]]</li><li>had a line of noisy [[34]] attached to them</li><li>could be triangular, rectangular or [[35]] shaped</li><li>Had patterns from clay mixed with [[36]] oil</li><li>sometimes had human head masks with [[37]] and a tattoo</li></ul><p class=\"n-h\"><strong>Purpose and function of kites:</strong></p><ul><li>a way of sending [[38]] to gods</li><li>a way of telling other villages that a/an [[39]] was necessary</li><li>a mean of [[40]] If enemies were coming</li></ul>"
+    }
+   ]
+  }
+ ]
+}
